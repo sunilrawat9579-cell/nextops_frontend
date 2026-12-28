@@ -10,6 +10,7 @@ terraform {
     storage_account_name = "nextopstfstate123"
     container_name       = "tfstate"
     key                  = "qa.terraform.tfstate"
+    use_azuread_auth = true
   }
 
 }
